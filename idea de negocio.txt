@@ -1,0 +1,21 @@
+Fuente económica
+↓
+Python
+↓
+SQL
+↓
+Power BI
+↓
+Página web
+
+
+
+
+TRM - Banco de la republica - https://totoro.banrep.gov.co/estadisticas-economicas/
+Indicador bancaria de referencia (IBR) (Media de tasas)- Banco de la republica - https://totoro.banrep.gov.co/estadisticas-economicas/
+PIB - Banco de la republica - https://totoro.banrep.gov.co/estadisticas-economicas/
+Tasa de Desempleo - https://totoro.banrep.gov.co/estadisticas-economicas/
+Inflación total - Banco de la republica - https://totoro.banrep.gov.co/estadisticas-economicas/
+
+
+IPC - view-source:https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc/ipc-informacion-tecnica
